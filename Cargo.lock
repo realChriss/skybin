@@ -888,6 +888,25 @@ dependencies = [
 ]
 
 [[package]]
+name = "craft-time"
+version = "0.1.0"
+source = "git+https://github.com/storytold/craft-libs?rev=a4db799563c9ccd7217e1731ec34c58f6ba57248#a4db799563c9ccd7217e1731ec34c58f6ba57248"
+dependencies = [
+ "serde",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "craft-timeline"
+version = "0.1.0"
+source = "git+https://github.com/storytold/craft-libs?rev=a4db799563c9ccd7217e1731ec34c58f6ba57248#a4db799563c9ccd7217e1731ec34c58f6ba57248"
+dependencies = [
+ "craft-time",
+ "serde",
+ "web-time",
+]
+
+[[package]]
 name = "crc32fast"
 version = "1.5.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1482,7 +1501,7 @@ dependencies = [
  "filmcraft-color",
  "filmcraft-project",
  "filmcraft-text",
- "filmcraft-time",
+ "filmcraft-time 0.20.1",
  "roxmltree",
  "thiserror 2.0.21",
 ]
@@ -1510,7 +1529,7 @@ dependencies = [
  "filmcraft-mpegts",
  "filmcraft-mxf",
  "filmcraft-prores",
- "filmcraft-time",
+ "filmcraft-time 0.20.1",
  "filmcraft-vp8",
  "filmcraft-vp9",
  "image",
@@ -1571,7 +1590,7 @@ dependencies = [
  "filmcraft-prores",
  "filmcraft-render",
  "filmcraft-text",
- "filmcraft-time",
+ "filmcraft-time 0.20.1",
  "image",
  "rayon",
  "serde",
@@ -1586,7 +1605,7 @@ version = "0.20.1"
 source = "git+https://github.com/storytold/filmcraft?tag=v0.20.1#cedf0c9bd060eb06a977d532402be2097c9ebe42"
 dependencies = [
  "filmcraft-color",
- "filmcraft-time",
+ "filmcraft-time 0.20.1",
  "rayon",
  "serde",
 ]
@@ -1653,7 +1672,7 @@ dependencies = [
  "filmcraft-color",
  "filmcraft-dng",
  "filmcraft-frame",
- "filmcraft-time",
+ "filmcraft-time 0.20.1",
  "image",
  "rayon",
  "serde",
@@ -1707,7 +1726,7 @@ dependencies = [
  "filmcraft-h264",
  "filmcraft-hevc",
  "filmcraft-isobmff",
- "filmcraft-time",
+ "filmcraft-time 0.20.1",
  "libloading",
  "log",
  "objc2-core-foundation",
@@ -1725,7 +1744,7 @@ dependencies = [
  "filmcraft-color",
  "filmcraft-geom",
  "filmcraft-media",
- "filmcraft-time",
+ "filmcraft-time 0.20.1",
  "serde",
  "serde_json",
  "thiserror 2.0.21",
@@ -1755,7 +1774,7 @@ dependencies = [
  "filmcraft-media",
  "filmcraft-project",
  "filmcraft-text",
- "filmcraft-time",
+ "filmcraft-time 0.20.1",
  "rayon",
  "serde",
  "serde_json",
@@ -1780,6 +1799,15 @@ version = "0.20.1"
 source = "git+https://github.com/storytold/filmcraft?tag=v0.20.1#cedf0c9bd060eb06a977d532402be2097c9ebe42"
 dependencies = [
  "serde",
+]
+
+[[package]]
+name = "filmcraft-time"
+version = "0.21.0"
+source = "git+https://github.com/storytold/filmcraft?tag=v0.21.0#1d72183dba1a424c16404741982472f98e294253"
+dependencies = [
+ "craft-time",
+ "craft-timeline",
 ]
 
 [[package]]
@@ -4436,7 +4464,7 @@ dependencies = [
  "filmcraft-frame",
  "filmcraft-media",
  "filmcraft-platform",
- "filmcraft-time",
+ "filmcraft-time 0.21.0",
  "image",
  "keyring",
  "reqwest",
