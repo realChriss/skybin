@@ -5,7 +5,7 @@ edition = "2024"
 license = "Apache-2.0"
 
 [dependencies]
-eframe = { version = "0.37.0", default-features = false, features = ["clipboard", "default_fonts", "glow", "links", "persistence", "wayland", "x11"] }
+eframe = { version = "0.38.1", default-features = false, features = ["clipboard", "default_fonts", "glow", "links", "persistence", "wayland", "x11"] }
 egui = { version = "0.37.0", default-features = false, features = ["monochrome_emoji_fonts"] }
 egui_extras = { version = "0.37.0", default-features = false, features = ["image", "gif", "webp"] }
 # not on crates.io; a version tag lets Dependabot bump it
