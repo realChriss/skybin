@@ -33,7 +33,7 @@ opt-level = "s"
 winresource = "0.1.31"
 
 [dev-dependencies]
-egui_kittest = "0.37.0"
+egui_kittest = "0.38.1"
 
 [target.'cfg(windows)'.dependencies]
 windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_Security_Cryptography"] }
